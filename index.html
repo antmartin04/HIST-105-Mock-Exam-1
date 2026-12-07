@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>US History Mock Exam: Lectures 11–15</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#faf8f4;--fg:#222;--mut:#666;--card:#fff;--bd:#d8d2c6;--ac:#7a2e2e;--ok:#e3f3e3;--okb:#2e7d32;--no:#fbe5e5;--nob:#b3261e;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#1c1a18;--fg:#eee;--mut:#aaa;--card:#26231f;--bd:#443f38;--ac:#e0a0a0;--ok:#1d3a1f;--okb:#6fcf75;--no:#401c1a;--nob:#ff8a80}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 Georgia,'Times New Roman',serif}
+main{max-width:700px;margin:0 auto;padding:20px 16px 40px}
+h1{font-size:1.3rem;margin:0}.sub{color:var(--mut);font-size:.9rem}
+.bar{height:6px;background:var(--bd);border-radius:3px;margin:12px 0}.bar i{display:block;height:100%;background:var(--ac);border-radius:3px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:18px}
+.tag{font:600 .75rem system-ui,sans-serif;color:var(--ac);text-transform:uppercase;letter-spacing:.05em}
+.q{font-size:1.1rem;margin:6px 0 14px}
+button{font:inherit;color:inherit;cursor:pointer}
+.opt{display:block;width:100%;text-align:left;background:var(--bg);border:1px solid var(--bd);border-radius:6px;padding:10px 12px;margin:8px 0}
+.opt:hover:not(:disabled){border-color:var(--ac)}
+.opt.ok{background:var(--ok);border-color:var(--okb)}.opt.no{background:var(--no);border-color:var(--nob)}
+.fb{margin-top:12px;padding:10px 12px;border-left:4px solid var(--ac);background:var(--bg);font-size:.95rem}
+.nx{margin-top:14px;background:var(--ac);color:var(--bg);border:0;border-radius:6px;padding:10px 20px}
+.big{font-size:2.4rem;margin:8px 0}
+</style></head><body><main>
+<h1>US History Mock Exam</h1><div class="sub">Lectures 11–15 · 27 multiple choice + 9 true/false · answers shown after each question</div>
+<div class="bar"><i id="p" style="width:0"></i></div>
+<div class="card" id="c"></div>
+</main>
+<script>
+const M=(q,o,a,e)=>({t:'MC',q,o,a,e}),T=(q,a,e)=>({t:'TF',q,o:['True','False'],a:a?0:1,e});
+const mc=[
+M("What most contributed to the death of the Federalist Party?",["They proposed changes right after the nation's patriotic victory over Britain, terrible timing","They supported the Louisiana Purchase","They lost control of the Supreme Court","They were banned by Monroe"],0,"The Era of Good Feelings was a surge of patriotism after the war; Federalists' proposals looked out of step and the party died."),
+M("The Monroe Doctrine (1823) declared that:",["The US would colonize Latin America","The Americas were closed to future European colonization, and the US would stay out of European affairs","Britain and the US would jointly rule Oregon","Spain must leave Florida"],1,"It responded to the Grand Alliance's threat to new Latin American nations; Britain had proposed a joint declaration."),
+M("Why did Spain agree to the Adams-Onís Treaty (1819)?",["It was paid in gold","Spain couldn't control the Seminole in Florida, and Jackson's incursions made holding it impractical","The US threatened war over Cuba","Latin American nations demanded it"],1,"Spain couldn't control Florida, so the US effectively took the territory."),
+M("Which best describes the Panic of 1819?",["A minor correction caused only by the Bank of the US","The first major depression in US history, showing complex economic problems and ties to other powers","A crisis limited to the South","The result of the cotton gin"],1,"Even a perfectly functioning bank wouldn't have prevented it. Wildcat banking and the Bank of the US calling in debts made it worse."),
+M("What was the major effect of Whitney's cotton gin (1794)?",["It ended slavery in the Upper South","It made cotton growable in more places, boosting westward expansion of slavery","It lowered cotton prices so slavery declined","It created the textile mills of Lowell"],1,"Cotton could be processed profitably and grown widely, making planters richer and expanding slavery west."),
+M("The Tallmadge Proviso (1819) would have:",["Admitted Missouri as a slave state with no conditions","Banned new slave imports into Missouri and begun gradual emancipation","Set the 36°30' line","Created the Democratic Party"],1,"It stirred sectional conflict, with the Northern majority opposing slavery's expansion."),
+M("Which was part of the Missouri Compromise (1820)?",["Missouri free, Maine slave","Slavery banned in the Louisiana Purchase north of 36°30'","Slavery banned across the whole West","Popular sovereignty in all territories"],1,"Missouri entered as slave, Maine as free, keeping the Senate balanced. Henry Clay, 'The Great Compromiser', brokered it."),
+M("What was the 'Corrupt Bargain' of 1824?",["Jackson bribed electors","Clay, Speaker of the House, backed Adams, who then made Clay Secretary of State","Crawford withdrew for a cabinet post","Van Buren sold votes to the Whigs"],1,"Jackson had won the most votes; he and Van Buren used the 'bargain' to organize the Democratic Party."),
+M("Which was a feature of 'white male democracy' in the 1820s–30s?",["Property requirements for voting increased","More elected offices, state popular vote for electors, no property requirements","Women gained limited suffrage","Black men were enfranchised nationwide"],1,"Enfranchised: white men. Disfranchised: white women, Black men, and Black women."),
+M("Who supported Jackson?",["Wealthy Northern bankers","Westerners, Southerners, the nouveau riche, and those hurt by the Panic of 1819","Adams and Clay's National Republicans","Industrialists favoring high tariffs"],1,"They were anti-bank and favored states' rights; Jackson posed as champion of the common man."),
+M("What was the spoils system?",["Rotating civil service jobs by exam","The victorious party gave government jobs to supporters and fired the defeated party's","Dividing captured land among soldiers","Giving tariff revenue to the states"],1,"Jackson called it 'rotation of office', which also helped build his party."),
+M("What happened on the Trail of Tears?",["The Cherokee were relocated peacefully, helped by the Supreme Court","Forced removal under the Indian Removal Act (1830), with roughly 25% dying, despite Worcester v. Georgia","The Seminole voluntarily left Florida","The Army protected the tribes from settlers"],1,"Jackson ignored the Supreme Court's ruling, setting a precedent of the president acting above the law."),
+M("How was the Nullification Crisis (1832–33) resolved?",["Jackson let SC nullify the tariff","The Force Bill (stick) plus the Tariff of 1833 (carrot) led SC to back down","The Supreme Court ruled for SC","Calhoun was elected president"],1,"Clay's compromise lowered tariffs; Calhoun's 'Exposition and Protest' had asserted states could nullify federal laws."),
+M("In the Bank War, how did Jackson 'kill the bank'?",["Vetoed the recharter, then Taney moved federal deposits to 'pet banks'","Won a Supreme Court case","Raised tariffs","Bought its stock"],0,"Pet banks were state banks controlled by loyal Democrats. The Panic of 1837 followed."),
+M("The Erie Canal (1825) was significant because it:",["Connected the Great Lakes to the Atlantic, cutting shipping time and costs","Linked the Mississippi to the Gulf","Was the first railroad","Was built by Robert Fulton"],0,"It unified NE and NW and let farmers ship goods efficiently. Fulton's Clermont (1807) was the steamboat."),
+M("What caused the Irish potato famine's severity?",["Too much rain across Europe","Reliance on only 1–2 potato varieties, so blight wiped out nearly all crops","British embargo on all food","Overpopulation of Manhattan"],1,"Irish population fell from 8.2M (1841) to 6.6M (1851). Irish were 1/3 of all immigrants 1820–1860."),
+M("Charles Finney's preaching during the Second Great Awakening emphasized:",["Predestination","Ordinary people could choose salvation and strive for perfection","Church-state union","Rejecting reform"],1,"The revivals responded to Market Revolution change; Baptists and Methodists became the largest denominations."),
+M("Which is NOT one of the four virtues of the Cult of Domesticity?",["Purity","Piety","Independence","Submissiveness"],2,"The four: purity, piety, domesticity, and submissiveness. Coverture limited married women's rights."),
+M("Why were many women active in the temperance movement?",["Alcohol was banned by law","Married women couldn't control money, so husbands' wages were spent on drink, and abuse followed","Churches required it","Politicians recruited them"],1,"The American Temperance Society (1826) moved from moderation to abstinence; Lyman Beecher stressed self-control."),
+M("How did antislavery differ from abolition?",["They were identical","Antislavery was gradual (stop the spread, compensate owners); abolition demanded immediate end as a moral wrong","Antislavery wanted immediate emancipation","Abolitionists backed colonization"],1,"The American Colonization Society, sending freed slaves to Africa, was a gradualist approach."),
+M("What was a result of Nat Turner's rebellion (1831)?",["Slavery was abolished in Virginia","Fear in the South and harsher laws, plus a stronger defense of slavery","Northern states banned abolitionists","Turner was pardoned"],1,"It was the largest armed slave revolt in US history; Turner and about 50 men killed 53 whites."),
+M("How did the Southern defense of slavery change in the 1830s?",["From 'positive good' to 'necessary evil'","From 'necessary evil' to 'positive good', defended using Bible, race, history","Slavery was no longer defended","It shifted to compensation"],1,"Political defenses included states' rights, the 1836 Gag Rule, and mail censorship."),
+M("What did the Grimké sisters do that drew the 1836 Pastoral Letter reprimand?",["Ran a newspaper","Spoke to mixed (men and women) groups against slavery","Led a rebellion","Published The Liberator"],1,"They argued slavery was sin and women should act against it. The Pennsylvania Hall (1838) was burned by a mob."),
+M("Horace Mann is associated with which reform?",["Asylum reform","Common school movement, tax-funded public schools","Temperance","Utopian communities"],1,"He convinced Massachusetts to fund public schooling. Opponents included working-class Democrats and immigrant/Catholic families."),
+M("What happened at the Seneca Falls Convention (1848)?",["Slavery was abolished","The Declaration of Sentiments was issued, calling for women's rights including suffrage","Dorothea Dix proposed asylums","The Know-Nothings formed"],1,"Mott and Stanton, barred as delegates at an antislavery convention, organized it."),
+M("Which community practiced celibate communism and common property under Mother Ann Lee?",["Oneida","Shakers","Mormons","Brook Farm"],1,"Oneida (John Humphrey Noyes) practiced complex marriage; Brook Farm was secular; Mormons were founded by Joseph Smith (1830)."),
+M("Which pairing of author and work is correct?",["Whitman, Walden","Thoreau, Walden (1854)","Emerson, Leaves of Grass","Thoreau, Nature"],1,"Emerson: 'Nature'; Thoreau: Walden; Whitman: Leaves of Grass (1855). Transcendentalism emphasized intuition and innate goodness.")];
+const tf=[
+T("Jackson approved more internal improvements than all previous administrations combined, despite vetoing the Maysville Road Bill.",true,"True. He favored bills that helped Democratic states."),
+T("The Know-Nothings wanted to make citizenship easier for immigrants.",false,"False. They wanted longer residency requirements and limits on voting and officeholding."),
+T("Most new enslaved people added between 1800 and 1830 came from births, not imports.",true,"True. Slave prices rose as textile demand drove cotton."),
+T("Most Northerners were abolitionists.",false,"False. Southerners believed they were, but most Northerners were not."),
+T("Sojourner Truth's 1851 speech is remembered as 'Ain't I a Woman?'",true,"True. She also sued her former owner and won her son back."),
+T("Dorothea Dix helped create a new asylum system to separate the mentally ill from criminals in prisons.",true,"True. Asylums were strict and aimed to teach order."),
+T("Sylvester Graham, who popularized whole wheat, was a health reformer.",true,"True. Grahamites targeted poor diet, health, and morals."),
+T("Walt Whitman wrote Walden.",false,"False. Thoreau wrote Walden; Whitman wrote Leaves of Grass."),
+T("Common school reform was supported by working-class Democrats and Catholic immigrant families.",false,"False. Whigs, business class, and labor unions supported it; Protestant-based schools hoped to convert Catholics.")];
+const Q=[];mc.forEach((x,i)=>{Q.push(x);if(i%3==2)Q.push(tf[(i-2)/3])});
+let i=0,s=0,miss=[];const c=document.getElementById('c');
+function show(){document.getElementById('p').style.width=(i/Q.length*100)+'%';
+if(i>=Q.length){const pc=Math.round(s/Q.length*100);c.innerHTML=`<div class="tag">Finished</div><div class="big">${s} / ${Q.length} (${pc}%)</div>`+(miss.length?`<p>Review these topics:</p><ul>${miss.map(n=>`<li>Q${n}: ${Q[n-1].q}</li>`).join('')}</ul>`:'<p>Perfect score!</p>')+`<button class="nx" onclick="i=s=0;miss=[];show()">Retake</button>`;return}
+const x=Q[i];c.innerHTML=`<div class="tag">Question ${i+1} of ${Q.length} · ${x.t==='MC'?'Multiple choice':'True / False'}</div><div class="q">${x.q}</div>`+x.o.map((o,k)=>`<button class="opt" onclick="pick(${k})">${x.t==='MC'?'ABCD'[k]+'. ':''}${o}</button>`).join('')+'<div id="f"></div>'}
+function pick(k){const x=Q[i],b=c.querySelectorAll('.opt');b.forEach((e,j)=>{e.disabled=true;if(j==x.a)e.classList.add('ok');else if(j==k)e.classList.add('no')});
+const r=k==x.a;if(r)s++;else miss.push(i+1);
+document.getElementById('f').innerHTML=`<div class="fb"><b>${r?'Correct!':'Incorrect.'}</b> ${r?'':'Answer: '+(x.t==='MC'?'ABCD'[x.a]+'. ':'')+x.o[x.a]+'. '}${x.e}</div><button class="nx" onclick="i++;show()">${i==Q.length-1?'See results':'Next'}</button>`}
+show();
+</script></body></html>
